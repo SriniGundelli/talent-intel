@@ -1,0 +1,46 @@
+# Talent Market Map: {{ role }}
+
+**Scope:** {{ scope.industry }} · {{ scope.geography }}{% if scope.anchor_context %} · {{ scope.anchor_context }}{% endif %}
+**Generated:** {{ generated_at }}
+
+## Competitor & Company Landscape
+
+{% for c in companies %}
+- **{{ c.name }}**{% if c.size_or_stage %} ({{ c.size_or_stage }}){% endif %} — {{ c.why }}
+{% endfor %}
+
+## Talent Pools
+
+{% for p in talent_pools %}
+- **{{ p.pool }}** _{{ p.type }}_ — {{ p.signal }}
+{% endfor %}
+
+## Comp Signals
+
+{% for c in comp_signals %}
+- {{ c.range }} — source: {{ c.source }}. {{ c.note }}
+{% endfor %}
+
+> Comp figures are directional estimates from public sources, not authoritative bands. Leveling and equity vary by company.
+
+## Sourcing Angles
+
+{% for a in sourcing_angles %}
+### {{ a.angle }}
+{{ a.rationale }}
+{% if a.search_strings %}
+```
+{% for s in a.search_strings %}{{ s }}
+{% endfor %}```
+{% endif %}
+{% endfor %}
+
+## Sources
+
+{% for s in sources %}
+- {{ s }}
+{% endfor %}
+
+## Confidence Notes
+
+{{ confidence_notes }}

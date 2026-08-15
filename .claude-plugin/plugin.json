@@ -1,0 +1,11 @@
+{
+  "name": "talent-intel",
+  "version": "0.1.0",
+  "description": "Talent market mapping agent: turns a role or company brief into a talent pool, comp signal, and sourcing angle report using only free/public sources.",
+  "author": {
+    "name": "talent-intel contributors"
+  },
+  "homepage": "https://github.com/YOUR_GITHUB_USERNAME/talent-intel",
+  "license": "MIT",
+  "keywords": ["recruiting", "sourcing", "talent-mapping", "market-research"]
+}

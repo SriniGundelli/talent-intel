@@ -1,0 +1,87 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Talent Intel Market Map Report",
+  "type": "object",
+  "required": ["role", "scope", "companies", "talent_pools", "comp_signals", "sourcing_angles", "generated_at"],
+  "properties": {
+    "role": {
+      "type": "string",
+      "description": "Title and seniority of the role being mapped"
+    },
+    "scope": {
+      "type": "object",
+      "properties": {
+        "industry": { "type": "string" },
+        "geography": { "type": "string" },
+        "anchor_context": { "type": "string" }
+      }
+    },
+    "companies": {
+      "type": "array",
+      "description": "Companies identified as plausible talent sources",
+      "items": {
+        "type": "object",
+        "required": ["name", "why"],
+        "properties": {
+          "name": { "type": "string" },
+          "size_or_stage": { "type": "string" },
+          "why": { "type": "string" }
+        }
+      }
+    },
+    "talent_pools": {
+      "type": "array",
+      "description": "Feeder patterns: companies, programs, communities",
+      "items": {
+        "type": "object",
+        "required": ["pool", "type", "signal"],
+        "properties": {
+          "pool": { "type": "string" },
+          "type": { "type": "string", "enum": ["company", "school_or_program", "community", "other"] },
+          "signal": { "type": "string", "description": "Why this pool is relevant, with source if applicable" }
+        }
+      }
+    },
+    "comp_signals": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["source", "range", "note"],
+        "properties": {
+          "source": { "type": "string" },
+          "range": { "type": "string" },
+          "note": { "type": "string", "description": "Confidence/caveats, e.g. leveling ambiguity" }
+        }
+      }
+    },
+    "sourcing_angles": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["angle", "rationale"],
+        "properties": {
+          "angle": { "type": "string" },
+          "rationale": { "type": "string" },
+          "search_strings": {
+            "type": "array",
+            "items": { "type": "string" },
+            "description": "Generated Boolean/X-ray search strings for the user to run manually"
+          }
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "URLs consulted during research"
+    },
+    "confidence_notes": {
+      "type": "string",
+      "description": "Overall caveats about data thinness or freshness"
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date"
+    }
+  }
+}
