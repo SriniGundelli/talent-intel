@@ -46,7 +46,17 @@ your project's `.claude/skills/` (or install as a plugin — see
 skills/talent-intel/SKILL.md — the skill definition (start here to see the logic)
 schema/report.schema.json    — structured output shape
 examples/sample-report.md    — illustrative example output
+.github/social-preview.png   — GitHub social preview image
 ```
+
+## Repo metadata
+
+The GitHub repo description is: "MIT-licensed Claude Code skill: turns a role/company
+brief into a talent market map using only free/public sources." Topics: `recruiting`,
+`sourcing`, `talent-intelligence`, `claude-code`, `claude-skill`, `market-research`,
+`open-source`. Update both via repo Settings (or `gh api repos/:owner/:repo` / `gh
+repo edit --add-topic`) if the scope of the skill changes — keep them in sync so
+search and the social card stay accurate.
 
 ## Contributing
 
