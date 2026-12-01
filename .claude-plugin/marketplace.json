@@ -1,0 +1,12 @@
+{
+  "name": "talent-intel",
+  "description": "Open source talent market mapping for Claude Code.",
+  "owner": { "name": "SriniGundelli" },
+  "plugins": [
+    {
+      "name": "talent-intel",
+      "source": "./",
+      "description": "Talent market mapping from public sources."
+    }
+  ]
+}

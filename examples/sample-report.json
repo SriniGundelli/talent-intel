@@ -1,0 +1,60 @@
+{
+  "role": "Senior Site Reliability Engineer",
+  "scope": {
+    "industry": "Fintech / payments",
+    "geography": "Remote US"
+  },
+  "scope_flags": [
+    "Example only: the brief's budget sits below the posted range found for this market."
+  ],
+  "companies": [
+    {
+      "name": "ExamplePay",
+      "size_or_stage": "Series C",
+      "why": "Runs a payments platform with a dedicated reliability team.",
+      "source_url": "https://example.com/examplepay/careers"
+    },
+    {
+      "name": "Sample Ledger Co",
+      "why": "Adjacent infrastructure work likely transfers.",
+      "inference": true
+    }
+  ],
+  "talent_pools": [
+    {
+      "pool": "Reliability conference community",
+      "type": "community",
+      "signal": "Public programme shows active payments reliability talks.",
+      "source_url": "https://example.org/conference/programme"
+    }
+  ],
+  "comp_signals": [
+    {
+      "source": "ExamplePay job post",
+      "source_url": "https://example.com/examplepay/careers/sre",
+      "range": "150,000-180,000",
+      "currency": "USD",
+      "comp_type": "base",
+      "geography": "Remote US",
+      "as_of": "2026-11",
+      "note": "Single posting; not a market average."
+    }
+  ],
+  "sourcing_angles": [
+    {
+      "angle": "Payments infrastructure teams",
+      "rationale": "Closest match to the reliability problems in the brief.",
+      "search_strings": [
+        "site:linkedin.com/in \"site reliability\" (ExamplePay OR \"Sample Ledger\") -jobs",
+        "site:linkedin.com/in (\"SRE\" OR \"site reliability\") payments -jobs"
+      ]
+    }
+  ],
+  "sources": [
+    "https://example.com/examplepay/careers",
+    "https://example.com/examplepay/careers/sre",
+    "https://example.org/conference/programme"
+  ],
+  "confidence_notes": "Every company, figure and URL here is invented to show the format.",
+  "generated_at": "2026-12-01"
+}
