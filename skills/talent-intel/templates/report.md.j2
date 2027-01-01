@@ -2,23 +2,30 @@
 
 **Scope:** {{ scope.industry }} · {{ scope.geography }}{% if scope.anchor_context %} · {{ scope.anchor_context }}{% endif %}
 **Generated:** {{ generated_at }}
+{% if scope_flags %}
+## Brief vs. Market
+
+{% for f in scope_flags %}
+- {{ f }}
+{% endfor %}
+{% endif %}
 
 ## Competitor & Company Landscape
 
 {% for c in companies %}
-- **{{ c.name }}**{% if c.size_or_stage %} ({{ c.size_or_stage }}){% endif %} — {{ c.why }}
+- **{{ c.name }}**{% if c.size_or_stage %} ({{ c.size_or_stage }}){% endif %} — {{ c.why }} {% if c.source_url %}([source]({{ c.source_url }})){% else %}_(inference)_{% endif %}
 {% endfor %}
 
 ## Talent Pools
 
 {% for p in talent_pools %}
-- **{{ p.pool }}** _{{ p.type }}_ — {{ p.signal }}
+- **{{ p.pool }}** _{{ p.type }}_ — {{ p.signal }} {% if p.source_url %}([source]({{ p.source_url }})){% else %}_(inference)_{% endif %}
 {% endfor %}
 
 ## Comp Signals
 
 {% for c in comp_signals %}
-- {{ c.range }} — source: {{ c.source }}. {{ c.note }}
+- {{ c.currency }} {{ c.range }} ({{ c.comp_type }}, {{ c.geography }}, {{ c.as_of }}) — [{{ c.source }}]({{ c.source_url }}). {{ c.note }}
 {% endfor %}
 
 > Comp figures are directional estimates from public sources, not authoritative bands. Leveling and equity vary by company.

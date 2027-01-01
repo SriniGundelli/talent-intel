@@ -11,16 +11,20 @@ Thanks for considering a contribution to talent-intel.
 - **No gated-platform automation.** Don't add scraping or login automation for
   LinkedIn or similar platforms, even behind a flag. Generate search strings
   instead.
-- **No individual PII by default.** Keep the skill scoped to market/pool-level
-  output, not named-candidate dossiers.
+- **No named individuals.** Keep the skill scoped to market and pool level output.
+- **Fair sourcing.** No filtering, ranking, or search terms based on protected
+  characteristics or proxies for them.
+- **No invented data in examples.** Use clearly fictional names and `example.com`
+  URLs; never attach made-up figures to real companies or sites.
 
 ## Making changes
 
 1. Fork and branch from `main`.
-2. Edit `skills/talent-intel/SKILL.md` for behavior changes, `schema/report.schema.json`
+2. Edit `skills/talent-intel/SKILL.md` for behavior changes, `skills/talent-intel/schema/report.schema.json`
    for output shape changes, and `skills/talent-intel/templates/report.md.j2` for
    report formatting.
-3. If you change the output shape, update `examples/sample-report.md` to match.
+3. If you change the output shape, update both files in `examples/` to match
+   and bump `version` in `.claude-plugin/plugin.json`.
 4. Open a PR describing what changed and why.
 
 ## Reporting issues
